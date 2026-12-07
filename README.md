@@ -1,6 +1,6 @@
 <p align="center"><img src="PLNSxSPKLU.png" width="50%" height="50%" align="center"></p>
 
-# ⚡ Command Center SPKLU PLN Nusa Daya NTB (Helpdesk Otomatis)
+# ⚡ Command Center SPKLU PLN Services NTB (Helpdesk Otomatis)
 
 Web sederhana berbasis **GitHub Pages** untuk menghubungkan pengguna SPKLU langsung ke **teknisi piket yang sedang bertugas** melalui WhatsApp, hanya dengan **scan QR Code** di lokasi SPKLU.
 
