@@ -1,4 +1,4 @@
-<p align="center"><img src="SPKLU PLNS.png" width="250" height="250" align="center"></p>
+<p align="center"><img src="PLNSxSPKLU.png" width="250" height="250" align="center"></p>
 
 # ⚡ Command Center SPKLU PLN Nusa Daya NTB (Helpdesk Otomatis)
 
