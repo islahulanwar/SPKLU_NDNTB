@@ -130,4 +130,4 @@ Tidak perlu edit HTML.
 ## 👤 Author
 
 Islahul Anwar  
-PLN Nusa Daya NTB
+PLN Services NTB
